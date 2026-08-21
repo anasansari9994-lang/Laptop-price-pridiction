@@ -61,4 +61,4 @@ Make sure the dataset is available in the correct path before running the notebo
 
 1. Clone the repository:
    ```bash
-   git clone <[(https://github.com/anasansari9994-lang/Laptop-price-pridiction)]>
+   git clone https://github.com/anasansari9994-lang/Laptop-price-pridiction)
